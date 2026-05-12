@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Deep CS Learning Agent</title>
+    <link rel="stylesheet" href="/static/app.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Local multi-agent system</p>
+          <h1>Deep CS Learning Agent</h1>
+        </div>
+        <div class="status" id="runtimeStatus">Checking runtime...</div>
+      </section>
+
+      <section class="workspace">
+        <aside class="control-panel">
+          <label>
+            Subject
+            <select id="subjectSelect"></select>
+          </label>
+
+          <label>
+            Topic
+            <select id="topicSelect"></select>
+          </label>
+
+          <label>
+            Available minutes
+            <input id="minutesInput" type="number" min="15" max="240" value="60">
+          </label>
+
+          <div class="mode-row" role="group" aria-label="Session actions">
+            <button id="planBtn" type="button">Plan</button>
+            <button id="learnBtn" type="button">Learn</button>
+            <button id="quizBtn" type="button">Quiz</button>
+            <button id="practicalBtn" type="button">Practical</button>
+          </div>
+
+          <label>
+            Your quiz answers
+            <textarea id="answersInput" rows="9" placeholder="Write your answer from memory before evaluating."></textarea>
+          </label>
+
+          <button id="evaluateBtn" class="primary" type="button">Evaluate Answers</button>
+        </aside>
+
+        <section class="output-panel">
+          <div class="output-head">
+            <div>
+              <p class="eyebrow">Current session</p>
+              <h2 id="outputTitle">Ready</h2>
+            </div>
+            <button id="refreshBtn" type="button">Refresh Data</button>
+          </div>
+          <pre id="outputBox">Choose a subject and start with Plan or Learn.</pre>
+        </section>
+      </section>
+
+      <section class="data-grid">
+        <div class="data-panel">
+          <div class="panel-head">
+            <h2>Progress</h2>
+            <span id="progressCount">0 topics</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Subject</th>
+                  <th>Topic</th>
+                  <th>Status</th>
+                  <th>Score</th>
+                  <th>Next Revision</th>
+                </tr>
+              </thead>
+              <tbody id="progressBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="data-panel">
+          <div class="panel-head">
+            <h2>Recent Sessions</h2>
+            <span id="sessionCount">0 saved</span>
+          </div>
+          <div id="sessionsList" class="sessions-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,607 @@
+{
+  "subjects": [
+    {
+      "id": "dsa",
+      "name": "DSA",
+      "priority": 1,
+      "description": "Algorithmic thinking, abstraction building, optimization intuition, and engineering problem solving.",
+      "learning_goal": "Build deep problem-solving intuition, interview articulation, abstraction layering, optimization thinking, debugging discipline, and transferable engineering reasoning.",
+      "topics": [
+        {
+          "id": "dsa-complexity",
+          "name": "Complexity, Constraints, and Problem Framing",
+          "difficulty": 2,
+          "mental_models": [
+            "growth of work",
+            "constraint-driven thinking",
+            "tradeoff analysis"
+          ],
+          "engineering_connections": [
+            "backend scalability",
+            "latency",
+            "resource efficiency"
+          ],
+          "common_mistakes": [
+            "memorizing Big-O blindly",
+            "ignoring constraints",
+            "premature optimization"
+          ],
+          "prerequisites": []
+        },
+        {
+          "id": "dsa-arrays",
+          "name": "Arrays, Traversal Patterns, and State Tracking",
+          "difficulty": 3,
+          "mental_models": [
+            "state evolution",
+            "window movement",
+            "incremental computation"
+          ],
+          "engineering_connections": [
+            "stream processing",
+            "analytics systems",
+            "cache locality"
+          ],
+          "common_mistakes": [
+            "boundary errors",
+            "brute-force fixation",
+            "losing state during traversal"
+          ],
+          "prerequisites": ["dsa-complexity"]
+        },
+        {
+          "id": "dsa-hashing",
+          "name": "Hashing and Constant-Time Thinking",
+          "difficulty": 3,
+          "mental_models": [
+            "fast lookup",
+            "frequency compression",
+            "state indexing"
+          ],
+          "engineering_connections": [
+            "caching",
+            "database indexing",
+            "distributed systems"
+          ],
+          "common_mistakes": [
+            "wrong key selection",
+            "overusing sorting",
+            "collision misunderstanding"
+          ],
+          "prerequisites": ["dsa-arrays"]
+        },
+        {
+          "id": "dsa-search",
+          "name": "Binary Search and Search-Space Reduction",
+          "difficulty": 4,
+          "mental_models": [
+            "monotonicity",
+            "divide-and-narrow",
+            "answer-space reasoning"
+          ],
+          "engineering_connections": [
+            "query optimization",
+            "database retrieval",
+            "performance tuning"
+          ],
+          "common_mistakes": [
+            "off-by-one mistakes",
+            "wrong invariants",
+            "invalid monotonic assumptions"
+          ],
+          "prerequisites": ["dsa-arrays"]
+        },
+        {
+          "id": "dsa-linked",
+          "name": "Linked Structures and Pointer Reasoning",
+          "difficulty": 4,
+          "mental_models": [
+            "reference flow",
+            "structural mutation",
+            "pointer transitions"
+          ],
+          "engineering_connections": [
+            "memory systems",
+            "runtime internals",
+            "allocators"
+          ],
+          "common_mistakes": [
+            "pointer loss",
+            "mutation order bugs",
+            "cycle mishandling"
+          ],
+          "prerequisites": ["dsa-arrays"]
+        },
+        {
+          "id": "dsa-stack-queue",
+          "name": "Stacks, Queues, and Sequential State Systems",
+          "difficulty": 4,
+          "mental_models": [
+            "LIFO/FIFO flow",
+            "state rollback",
+            "processing order"
+          ],
+          "engineering_connections": [
+            "OS schedulers",
+            "call stacks",
+            "task queues"
+          ],
+          "common_mistakes": [
+            "wrong ordering assumptions",
+            "state leakage",
+            "monotonic stack confusion"
+          ],
+          "prerequisites": ["dsa-arrays"]
+        },
+        {
+          "id": "dsa-recursion",
+          "name": "Recursion and Recursive Decomposition",
+          "difficulty": 5,
+          "mental_models": [
+            "self-similarity",
+            "recursive decomposition",
+            "state propagation"
+          ],
+          "engineering_connections": [
+            "tree systems",
+            "compiler parsing",
+            "DFS traversal"
+          ],
+          "common_mistakes": [
+            "missing base cases",
+            "incorrect recursive assumptions",
+            "stack-flow confusion"
+          ],
+          "prerequisites": ["dsa-stack-queue"]
+        },
+        {
+          "id": "dsa-trees",
+          "name": "Trees and Hierarchical Abstractions",
+          "difficulty": 5,
+          "mental_models": [
+            "hierarchical decomposition",
+            "subtree independence",
+            "recursive propagation"
+          ],
+          "engineering_connections": [
+            "file systems",
+            "DOM trees",
+            "database indexes"
+          ],
+          "common_mistakes": [
+            "incorrect recursion flow",
+            "subtree confusion",
+            "state-sharing bugs"
+          ],
+          "prerequisites": ["dsa-recursion"]
+        },
+        {
+          "id": "dsa-graphs",
+          "name": "Graphs, Connectivity, and Traversal Systems",
+          "difficulty": 6,
+          "mental_models": [
+            "connectivity",
+            "exploration systems",
+            "path propagation"
+          ],
+          "engineering_connections": [
+            "routing systems",
+            "social networks",
+            "dependency graphs"
+          ],
+          "common_mistakes": [
+            "visited-state errors",
+            "cycle confusion",
+            "incorrect traversal assumptions"
+          ],
+          "prerequisites": ["dsa-trees", "dsa-stack-queue"]
+        },
+        {
+          "id": "dsa-dp",
+          "name": "Dynamic Programming and State Optimization",
+          "difficulty": 7,
+          "mental_models": [
+            "overlapping subproblems",
+            "state transitions",
+            "optimization flow"
+          ],
+          "engineering_connections": [
+            "optimization systems",
+            "AI search",
+            "resource planning"
+          ],
+          "common_mistakes": [
+            "incorrect state definition",
+            "memorization without understanding",
+            "wrong transitions"
+          ],
+          "prerequisites": ["dsa-recursion", "dsa-search"]
+        }
+      ]
+    },
+
+    {
+      "id": "os-linux",
+      "name": "OS/Linux",
+      "priority": 2,
+      "description": "Execution systems, concurrency, memory abstraction, persistence, and systems reasoning.",
+      "learning_goal": "Understand how software executes, shares resources, scales, isolates failures, and interacts with hardware realistically.",
+      "topics": [
+        {
+          "id": "os-execution",
+          "name": "Program Execution and Process Lifecycle",
+          "difficulty": 3,
+          "mental_models": [
+            "execution lifecycle",
+            "process isolation",
+            "runtime environment"
+          ],
+          "engineering_connections": [
+            "backend services",
+            "containers",
+            "system daemons"
+          ],
+          "common_mistakes": [
+            "confusing process vs program",
+            "ignoring isolation boundaries"
+          ],
+          "prerequisites": []
+        },
+        {
+          "id": "os-concurrency",
+          "name": "Threads, Scheduling, and Concurrency",
+          "difficulty": 5,
+          "mental_models": [
+            "parallel execution",
+            "resource contention",
+            "time slicing"
+          ],
+          "engineering_connections": [
+            "web servers",
+            "parallel systems",
+            "async workloads"
+          ],
+          "common_mistakes": [
+            "race conditions",
+            "execution-order assumptions",
+            "deadlock blindness"
+          ],
+          "prerequisites": ["os-execution"]
+        },
+        {
+          "id": "os-memory",
+          "name": "Memory Management and Virtualization",
+          "difficulty": 6,
+          "mental_models": [
+            "virtual abstraction",
+            "paging",
+            "memory isolation"
+          ],
+          "engineering_connections": [
+            "performance engineering",
+            "runtime systems",
+            "memory debugging"
+          ],
+          "common_mistakes": [
+            "physical vs virtual confusion",
+            "cache misunderstandings"
+          ],
+          "prerequisites": ["os-concurrency"]
+        },
+        {
+          "id": "os-filesystems",
+          "name": "Persistence, File Systems, and Disk I/O",
+          "difficulty": 5,
+          "mental_models": [
+            "persistent storage",
+            "block abstraction",
+            "hierarchical storage"
+          ],
+          "engineering_connections": [
+            "databases",
+            "cloud storage",
+            "logging systems"
+          ],
+          "common_mistakes": [
+            "assuming disk behaves like RAM",
+            "ignoring I/O bottlenecks"
+          ],
+          "prerequisites": ["os-memory"]
+        },
+        {
+          "id": "os-observability",
+          "name": "Linux Processes, Signals, Monitoring, and /proc",
+          "difficulty": 4,
+          "mental_models": [
+            "system observability",
+            "runtime introspection",
+            "resource visibility"
+          ],
+          "engineering_connections": [
+            "DevOps",
+            "production debugging",
+            "system monitoring"
+          ],
+          "common_mistakes": [
+            "blind debugging",
+            "ignoring process metrics"
+          ],
+          "prerequisites": ["os-execution"]
+        }
+      ]
+    },
+
+    {
+      "id": "dbms-sql",
+      "name": "DBMS/SQL",
+      "priority": 3,
+      "description": "Data systems, indexing, consistency, query optimization, and scalable retrieval thinking.",
+      "learning_goal": "Understand how real-world systems store, retrieve, optimize, and maintain data consistency at scale.",
+      "topics": [
+        {
+          "id": "dbms-modeling",
+          "name": "Data Modeling and Relational Thinking",
+          "difficulty": 3,
+          "mental_models": [
+            "entity relationships",
+            "schema abstraction",
+            "data normalization"
+          ],
+          "engineering_connections": [
+            "backend APIs",
+            "analytics systems",
+            "data architecture"
+          ],
+          "common_mistakes": [
+            "poor schema design",
+            "redundancy blindness"
+          ],
+          "prerequisites": []
+        },
+        {
+          "id": "dbms-query",
+          "name": "SQL Query Thinking and Relational Operations",
+          "difficulty": 5,
+          "mental_models": [
+            "set operations",
+            "join flow",
+            "query execution"
+          ],
+          "engineering_connections": [
+            "backend APIs",
+            "reporting systems",
+            "data engineering"
+          ],
+          "common_mistakes": [
+            "join explosion",
+            "incorrect grouping",
+            "filter-order misunderstanding"
+          ],
+          "prerequisites": ["dbms-modeling"]
+        },
+        {
+          "id": "dbms-indexing",
+          "name": "Indexing, Retrieval, and Query Optimization",
+          "difficulty": 6,
+          "mental_models": [
+            "search acceleration",
+            "tree indexing",
+            "execution planning"
+          ],
+          "engineering_connections": [
+            "search systems",
+            "backend scaling",
+            "performance tuning"
+          ],
+          "common_mistakes": [
+            "index overuse",
+            "query-plan ignorance",
+            "full-scan blindness"
+          ],
+          "prerequisites": ["dbms-query"]
+        },
+        {
+          "id": "dbms-transactions",
+          "name": "Transactions, Isolation, and Consistency Tradeoffs",
+          "difficulty": 7,
+          "mental_models": [
+            "atomicity",
+            "concurrency control",
+            "consistency guarantees"
+          ],
+          "engineering_connections": [
+            "banking systems",
+            "distributed systems",
+            "payment infrastructure"
+          ],
+          "common_mistakes": [
+            "assuming consistency is free",
+            "misunderstanding isolation levels"
+          ],
+          "prerequisites": ["dbms-indexing"]
+        }
+      ]
+    },
+
+    {
+      "id": "networks",
+      "name": "Computer Networks",
+      "priority": 4,
+      "description": "Communication systems, protocols, routing, reliability, and internet-scale interaction.",
+      "learning_goal": "Understand how distributed systems communicate, fail, recover, and exchange data reliably.",
+      "topics": [
+        {
+          "id": "net-foundations",
+          "name": "Network Foundations and Layered Models",
+          "difficulty": 3,
+          "mental_models": [
+            "layered abstraction",
+            "encapsulation",
+            "protocol separation"
+          ],
+          "engineering_connections": [
+            "internet architecture",
+            "backend communication",
+            "cloud systems"
+          ],
+          "common_mistakes": [
+            "memorizing layers blindly",
+            "protocol confusion"
+          ],
+          "prerequisites": []
+        },
+        {
+          "id": "net-addressing",
+          "name": "IP Addressing, Routing, and Packet Movement",
+          "difficulty": 4,
+          "mental_models": [
+            "packet forwarding",
+            "network paths",
+            "address hierarchy"
+          ],
+          "engineering_connections": [
+            "cloud networking",
+            "routing systems",
+            "microservices"
+          ],
+          "common_mistakes": [
+            "subnet confusion",
+            "routing misconceptions"
+          ],
+          "prerequisites": ["net-foundations"]
+        },
+        {
+          "id": "net-transport",
+          "name": "TCP, Reliability, and Connection Management",
+          "difficulty": 6,
+          "mental_models": [
+            "reliability guarantees",
+            "flow control",
+            "ordered delivery"
+          ],
+          "engineering_connections": [
+            "web applications",
+            "streaming systems",
+            "distributed systems"
+          ],
+          "common_mistakes": [
+            "TCP/UDP oversimplification",
+            "handshake misunderstanding"
+          ],
+          "prerequisites": ["net-addressing"]
+        },
+        {
+          "id": "net-web",
+          "name": "HTTP, HTTPS, DNS, and Modern Web Communication",
+          "difficulty": 5,
+          "mental_models": [
+            "request-response flow",
+            "name resolution",
+            "secure communication"
+          ],
+          "engineering_connections": [
+            "backend APIs",
+            "web infrastructure",
+            "authentication systems"
+          ],
+          "common_mistakes": [
+            "DNS misconceptions",
+            "TLS confusion",
+            "statelessness misunderstanding"
+          ],
+          "prerequisites": ["net-transport"]
+        }
+      ]
+    },
+
+    {
+      "id": "oop-design",
+      "name": "OOP/Design",
+      "priority": 5,
+      "description": "Object-oriented thinking, maintainability, abstraction design, and engineering judgment.",
+      "learning_goal": "Develop software design intuition, maintainable architecture thinking, and practical code judgment.",
+      "topics": [
+        {
+          "id": "oop-foundations",
+          "name": "Classes, Objects, and Behavioral Modeling",
+          "difficulty": 2,
+          "mental_models": [
+            "state + behavior",
+            "object interaction",
+            "abstraction boundaries"
+          ],
+          "engineering_connections": [
+            "backend systems",
+            "application architecture",
+            "domain modeling"
+          ],
+          "common_mistakes": [
+            "treating classes as syntax only",
+            "poor responsibility separation"
+          ],
+          "prerequisites": []
+        },
+        {
+          "id": "oop-pillars",
+          "name": "Encapsulation, Inheritance, and Polymorphism",
+          "difficulty": 4,
+          "mental_models": [
+            "behavior substitution",
+            "access boundaries",
+            "interface contracts"
+          ],
+          "engineering_connections": [
+            "framework design",
+            "plugin systems",
+            "API architecture"
+          ],
+          "common_mistakes": [
+            "inheritance overuse",
+            "tight coupling"
+          ],
+          "prerequisites": ["oop-foundations"]
+        },
+        {
+          "id": "oop-solid",
+          "name": "SOLID Principles and Dependency Thinking",
+          "difficulty": 6,
+          "mental_models": [
+            "dependency inversion",
+            "single responsibility",
+            "extensibility"
+          ],
+          "engineering_connections": [
+            "scalable architecture",
+            "clean codebases",
+            "microservices"
+          ],
+          "common_mistakes": [
+            "cargo-cult SOLID",
+            "overengineering"
+          ],
+          "prerequisites": ["oop-pillars"]
+        },
+        {
+          "id": "oop-patterns",
+          "name": "Design Patterns, Refactoring, and Code Evolution",
+          "difficulty": 6,
+          "mental_models": [
+            "reusable architecture",
+            "behavior orchestration",
+            "evolving systems"
+          ],
+          "engineering_connections": [
+            "enterprise systems",
+            "framework internals",
+            "production refactoring"
+          ],
+          "common_mistakes": [
+            "pattern memorization",
+            "using patterns unnecessarily"
+          ],
+          "prerequisites": ["oop-solid"]
+        }
+      ]
+    }
+  ]
+}

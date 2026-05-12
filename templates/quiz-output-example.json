@@ -1,0 +1,24 @@
+{
+  "subject": "DBMS/SQL",
+  "topic": "Isolation Levels",
+  "questions": [
+    {
+      "type": "definition",
+      "question": "What problem do isolation levels solve?"
+    },
+    {
+      "type": "mechanism",
+      "question": "Why can repeatable read still differ from serializable?"
+    },
+    {
+      "type": "real_world",
+      "question": "Why might a production system avoid the strictest isolation level?"
+    }
+  ],
+  "grading_rubric": [
+    "precision",
+    "mechanism",
+    "tradeoff reasoning",
+    "real-world judgment"
+  ]
+}

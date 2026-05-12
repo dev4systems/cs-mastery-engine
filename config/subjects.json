@@ -1,0 +1,49 @@
+{
+  "subjects": [
+    {
+      "id": "dsa",
+      "name": "DSA",
+      "priority": 1
+    },
+    {
+      "id": "oop_design",
+      "name": "OOP/Design",
+      "priority": 2
+    },
+    {
+      "id": "dbms_sql",
+      "name": "DBMS/SQL",
+      "priority": 3
+    },
+    {
+      "id": "os_linux",
+      "name": "OS/Linux",
+      "priority": 4
+    },
+    {
+      "id": "networks",
+      "name": "Computer Networks",
+      "priority": 5
+    },
+    {
+      "id": "swe",
+      "name": "Software Engineering",
+      "priority": 6
+    },
+    {
+      "id": "coa",
+      "name": "COA",
+      "priority": 7
+    },
+    {
+      "id": "compiler_toc",
+      "name": "Compiler/TOC",
+      "priority": 8
+    },
+    {
+      "id": "ai_ml",
+      "name": "AI/ML",
+      "priority": 9
+    }
+  ]
+}

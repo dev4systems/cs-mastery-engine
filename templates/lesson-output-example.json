@@ -1,0 +1,29 @@
+{
+  "subject": "OS/Linux",
+  "topic": "Process vs Thread",
+  "prerequisites": [
+    "Address space",
+    "CPU scheduling",
+    "Context switch"
+  ],
+  "deep_explanation": "Explain the concept deeply here.",
+  "mechanism_breakdown": [
+    "How a process is represented",
+    "How a thread shares resources",
+    "Why context switches differ"
+  ],
+  "tradeoffs": [
+    "Isolation vs overhead",
+    "Communication cost vs safety"
+  ],
+  "real_world_usage": [
+    "Web servers",
+    "Background workers",
+    "Browsers"
+  ],
+  "recall_questions": [
+    "Why is switching between threads often cheaper than processes?",
+    "When can threads become more dangerous than processes?"
+  ],
+  "practical_task": "Use Linux tools to inspect processes and threads for a running application."
+}
